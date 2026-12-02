@@ -1,5 +1,8 @@
 # Integración con tilcai-core 0.1.0
 
+Actualización CORE-01: referencia exacta `0.2.0`; ver [publicación, integridad y pruebas](core-0.2.0.md).
+La información de 0.1.0 que sigue describe la base previa.
+
 Rama de integración: feat/shared-core-contracts. Core se consume desde su registro privado.
 
 ## Superficie del paquete

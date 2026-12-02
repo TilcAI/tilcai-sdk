@@ -110,6 +110,6 @@
     "access": "public"
   },
   "dependencies": {
-    "tilcai-core": "npm:@tilcai/core@0.1.0"
+    "tilcai-core": "npm:@tilcai/core@0.2.0"
   }
 }
